@@ -1,0 +1,1922 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Школа 5. клас — урок, седмица 11</title>
+    <style>
+        :root {
+            font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+            color: #182639;
+            background: #f4f7fb
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0
+        }
+
+        .wrap {
+            max-width: 940px;
+            margin: auto;
+            padding: 34px 20px 80px
+        }
+
+        header {
+            background: #16355d;
+            color: white;
+            border-radius: 19px;
+            padding: 34px 38px;
+            margin-bottom: 32px
+        }
+
+        h1 {
+            font-size: 2.15rem;
+            line-height: 1.15;
+            margin: 0 0 9px
+        }
+
+        header p {
+            margin: 0;
+            color: #daebff;
+            line-height: 1.5
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px
+        }
+
+        nav a {
+            font-size: .9rem;
+            color: #e8f5ff;
+            text-decoration: none;
+            border: 1px solid #7eabc9;
+            border-radius: 99px;
+            padding: 7px 13px
+        }
+
+        nav a:hover {
+            background: #34577c
+        }
+
+        section {
+            margin: 34px 0 42px
+        }
+
+        h2 {
+            color: #173c68;
+            font-size: 1.55rem;
+            margin: 0 0 16px;
+            padding-bottom: 9px;
+            border-bottom: 2px solid #c8d9ee
+        }
+
+        h3 {
+            font-size: 1.17rem;
+            margin: 0 0 11px;
+            color: #163b66
+        }
+
+        .intro,
+        .explain {
+            line-height: 1.62;
+            font-size: 1.04rem
+        }
+
+        .explain {
+            background: #e8f1fc;
+            border-left: 4px solid #477db4;
+            border-radius: 0 12px 12px 0;
+            padding: 16px 20px;
+            margin: 16px 0 22px
+        }
+
+        .explain p {
+            margin: 0 0 10px
+        }
+
+        .explain p:last-child {
+            margin-bottom: 0
+        }
+
+        .explain ul {
+            margin: 8px 0 0;
+            padding-left: 23px
+        }
+
+        .task {
+            background: white;
+            border: 1px solid #dbe4ef;
+            border-radius: 14px;
+            padding: 21px 24px;
+            margin: 12px 0;
+            break-inside: avoid
+        }
+
+        .condition {
+            white-space: pre-wrap;
+            line-height: 1.54;
+            font-size: 1.01rem
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            background: #f0f4fa;
+            border-radius: 4px;
+            padding: 1px 5px
+        }
+
+        pre {
+            background: #142b46;
+            color: #eef7ff;
+            padding: 13px 17px;
+            border-radius: 9px;
+            overflow: auto;
+            margin: 12px 0 2px;
+            line-height: 1.55
+        }
+
+        pre code {
+            background: none;
+            padding: 0
+        }
+
+        .callout {
+            border-radius: 11px;
+            background: #fff5da;
+            border: 1px solid #ebd392;
+            padding: 14px 18px;
+            line-height: 1.5;
+            margin: 20px 0
+        }
+
+        @media print {
+            body {
+                background: white
+            }
+
+            .wrap {
+                max-width: none;
+                padding: 0
+            }
+
+            header {
+                background: white;
+                color: #173c68;
+                border-radius: 0;
+                border-bottom: 2px solid #173c68;
+                padding: 0 0 16px;
+                margin-bottom: 25px
+            }
+
+            header p {
+                color: #333
+            }
+
+            nav {
+                display: none
+            }
+
+            section {
+                margin: 25px 0
+            }
+
+            h2 {
+                break-after: avoid
+            }
+
+            .task {
+                padding: 15px 18px;
+                margin: 9px 0
+            }
+
+            pre {
+                background: #f1f5fa;
+                color: #111;
+                white-space: pre-wrap
+            }
+        }
+
+        .solution {
+            margin-top: 18px;
+            border-top: 1px solid #dbe4ef;
+            padding-top: 12px
+        }
+
+        .solution summary {
+            cursor: pointer;
+            display: inline-block;
+            list-style: none;
+            background: #e8f1fc;
+            color: #163b66;
+            font-weight: 700;
+            border-radius: 8px;
+            padding: 9px 14px;
+            user-select: none
+        }
+
+        .solution summary::-webkit-details-marker {
+            display: none
+        }
+
+        .solution summary::before {
+            content: '▸';
+            display: inline-block;
+            margin-right: 9px;
+            transition: transform .2s
+        }
+
+        .solution[open] summary::before {
+            transform: rotate(90deg)
+        }
+
+        .solution summary:hover,
+        .solution summary:focus-visible {
+            background: #d5e8fa
+        }
+
+        .solution summary:focus-visible {
+            outline: 2px solid #477db4;
+            outline-offset: 2px
+        }
+
+        .solution pre {
+            margin-top: 13px
+        }
+
+        .condition a {
+            color: #145b9d;
+            overflow-wrap: anywhere
+        }
+
+        .note {
+            background: #fff5da;
+            border: 1px solid #ebd392;
+            border-radius: 11px;
+            padding: 14px 18px;
+            line-height: 1.55;
+            margin: 16px 0
+        }
+		
+		img.capped-img {
+			max-width: 100%;
+		}
+		
+		.sample-cases {
+			max-width: 100%;
+			border: 1px solid black;
+			border-radius: 12px;
+			border-spacing: 0;
+			margin-bottom: 10px;
+			margin-top: 10px;
+		}
+		
+		.sample-cases th, .sample-cases td {
+			border: 1px solid black;
+			padding: 5px;
+		}
+		
+		.sample-cases td {
+			background-color: #dddddd;
+		}
+		
+		.sample-cases td:not(:first-child) {
+			vertical-align: top;
+		}
+		
+		.sample-header-row th{
+			background-color: lightblue;
+			min-width: 100px;
+		}
+		
+		.sample-cases tr:first-child th:first-child {
+			border-top-left-radius: 10px;
+		}
+
+		.sample-cases tr:first-child th:last-child {
+			border-top-right-radius: 10px;
+		}
+		
+		.sample-cases tr:last-child td:first-child {
+			border-bottom-left-radius: 10px;
+		}
+
+		.sample-cases tr:last-child td:last-child {
+			border-bottom-right-radius: 10px;
+		}
+		
+		.sample-row div {
+			font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+			word-break: break-all;
+			white-space-collapse: break-spaces;
+		}
+		
+		.sample-header-row .sample-header-empty {
+			min-width: 0px;
+		}
+		
+		.sample-row td:first-child {
+			text-align: center;
+		}
+		
+		.sample-row-hidden {
+			visibility:collapse;
+		}
+    </style>
+
+	<script>
+	document.addEventListener("DOMContentLoaded", () => {
+		var copyButtons = document.querySelectorAll(".copy-input-button");
+		// console.log(copyButtons);
+		copyButtons.forEach(button => {
+			button.addEventListener("click", e => {
+				// console.log(e.target);
+				
+				var button = e.target;
+				var testInput = button?.parentElement?.nextElementSibling?.innerText;
+
+				if(testInput)
+				{
+					navigator.clipboard.writeText(testInput);
+				}
+			});
+		});
+		
+		var hideTestsButtons = document.querySelectorAll(".hide-tests-button");
+		hideTestsButtons.forEach(button => {
+			button.addEventListener("click", e => {
+				// console.log(e.target);
+				
+				var button = e.target;
+				var tbody = button?.parentElement?.parentElement?.parentElement;
+				// console.log(tbody);
+				
+				if(!tbody)
+				{
+					return;
+				}
+				
+				trList = tbody.children;
+				// console.log(trList);
+				
+				if(!trList || trList.length <= 1)
+				{
+					return;
+				}
+				
+				var currHidden = trList[1].classList.contains("sample-row-hidden");
+				// console.log(currHidden);
+				
+				for(var i = 1; i < trList.length; ++i)
+				{
+					if(currHidden)
+					{
+						trList[i].classList.remove("sample-row-hidden");
+					}
+					else
+					{
+						trList[i].classList.add("sample-row-hidden");
+					}
+				}
+				
+				
+				button.innerText = currHidden ? "Скрий тестовете" : "Покажи тестовете";
+			});
+		});
+	});
+	</script>
+
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+	<h1>Вложени цикли</h1>
+	<p>C++ · Школа по информатика · 5. клас · Седмица 11</p>
+	<nav>
+		<a href="#nested-loops">Вложени цикли</a>
+		<a href="#problems-1">Задачи I</a>
+		<a href="#sequences-nested-loops">Редици и вложени цикли</a>
+		<a href="#problems-2">Задачи II</a>
+	</nav>
+</header>
+
+<article class="task">
+	<h3>Задача 1.1</h3>
+	<div>
+		<p>Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте правоъгълник от звездички с височина 5 и ширина <code>N</code>.</p>
+
+		<table class="sample-cases">
+			<tr class="sample-header-row">
+				<th class="sample-header-hide-tests-cell">
+					<button class="hide-tests-button">Скрий тестовете</button>
+				</th>
+				<th>Вход</th>
+				<th>Изход</th>
+			</tr>
+			<tr class="sample-row">
+				<td>
+					<button class="copy-input-button">копирай</button>
+				</td>
+				<td>
+					<div>8</div>
+				</td>
+				<td>
+					<div>********</div>
+					<div>********</div>
+					<div>********</div>
+					<div>********</div>
+					<div>********</div>
+				</td>
+			</tr>
+		</table>		
+	</div>
+	
+	<details class="solution">
+		<summary>Покажи решение</summary>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+
+    int col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+
+    col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+
+    col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+
+    col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+
+    col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+
+    return 0;
+}</code></pre>
+	</details>
+</article>
+
+<div class="explain">
+	<p>
+		Това решение е правилно, но е доста досадно за писане.
+		На практика сме написали един и същ код 5 пъти.
+	</p>
+	<p>
+		Ами ако правоъгълникът трябваше да има 100 реда? Или 1000?
+	</p>
+	
+	<p>
+		Вече знаем, че можем да използваме използваме цикли, за да не пишем един и същ код много пъти.
+	</p>
+
+	<p>
+		Нямаше ли да е по-лесно, ако можехме да сложим
+		целия код за извеждане на един ред в още един цикъл,
+		който да го изпълни 5 пъти?
+	</p>
+
+	<p>
+		<b>Ами... можем!</b>
+	</p>
+</div>
+
+<section id="nested-loops">
+	<h2>1. Вложени цикли</h2>
+	<div class="explain">
+		<p>
+			Досега в телата на <code>while</code> циклите писахме сравнително проста логика, например няколко <code>if</code>-а, аритметични операции или извеждане на числа.
+		</p>
+		<p>
+			В тялото на един цикъл обаче можем да поставим какъвто си искаме код, включително и друг цикъл. Такива цикли ще наричаме <b>вложени цикли</b>.
+		</p>
+		<p>
+			Цикълът, в който се намира другият цикъл, наричаме <b>външен цикъл</b>, а цикъла, който се намира в неговото тяло - <b>вътрешен цикъл</b>.
+		</p>
+		<p>
+			Ето как можем да решим Задача 1.1 с вложени цикли:
+		</p>
+		
+<pre><code>int n;
+cin &gt;&gt; n;
+int row, col;
+
+row = 0;
+while (row &lt; 5) {
+    col = 0;
+    while (col &lt; n) {
+        cout &lt;&lt; "*";
+        col = col + 1;
+    }
+    cout &lt;&lt; "\n";
+    row = row + 1;
+}</code></pre>
+
+		<br>
+		<p>
+			Външният цикъл се изпълнява 5 пъти. При всяко негово изпълнение вътрешният цикъл започва отначало и извежда цял ред от <code>n</code> звездички. След приключването на вътрешния цикъл преминаваме на нов ред.
+		</p>
+		<p>
+			Можем да си представим, че външният цикъл отговаря за редовете, а вътрешният - за елементите във всеки ред.
+		</p>
+		<p>
+			Обърнете внимание, че променливата <code>col</code> получава стойност <code>0</code> в началото на всяко изпълнение на външния цикъл. Ако забравим да я върнем към началната ѝ стойност, вътрешният цикъл няма да се изпълни отново - само веднъж.
+		</p>
+
+		<p>
+			С помощта на вложени цикли можем лесно да рисуваме фигури и да извеждаме таблици от числа.
+		</p>
+
+		<p>
+			Условието на вътрешния цикъл може да зависи и от стойността на променливата на външния цикъл. Така можем да извеждаме различен брой елементи на всеки ред.
+		</p>
+	</div>
+	
+	<article class="task">
+		<h3>Задача 1.2</h3>
+
+		<p>
+			Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте триъгълник от звездички с височина <code>N</code>.
+		</p>
+		<p>
+			На първия ред трябва да има една звездичка, на втория - две, на третия - три и така нататък.
+		</p>
+		
+		<table class="sample-cases">
+			<tr class="sample-header-row">
+				<th class="sample-header-hide-tests-cell">
+					<button class="hide-tests-button">Скрий тестовете</button>
+				</th>
+				<th>Вход</th>
+				<th>Изход</th>
+			</tr>
+			<tr class="sample-row">
+				<td>
+					<button class="copy-input-button">копирай</button>
+				</td>
+				<td>
+					<div>5</div>
+				</td>
+				<td>
+					<div>*</div>
+					<div>**</div>
+					<div>***</div>
+					<div>****</div>
+					<div>*****</div>
+				</td>
+			</tr>
+			<tr class="sample-row">
+				<td>
+					<button class="copy-input-button">копирай</button>
+				</td>
+				<td>
+					<div>3</div>
+				</td>
+				<td>
+					<div>*</div>
+					<div>**</div>
+					<div>***</div>
+				</td>
+			</tr>
+			<tr class="sample-row">
+				<td>
+					<button class="copy-input-button">копирай</button>
+				</td>
+				<td>
+					<div>1</div>
+				</td>
+				<td>
+					<div>*</div>
+				</td>
+			</tr>
+		</table>
+
+		<details class="solution">
+			<summary>Покажи решение</summary>
+			
+			<p>
+				Отново ще използваме два вложени цикъла. Този път обаче броят на звездичките на всеки ред е различен.
+			</p>
+			<p>
+				Забелязваме, че на ред с номер <code>row</code> (броейки от 0) трябва да изведем точно <code>row + 1</code> звездички. Затова условието на вътрешния цикъл ще бъде <code>col &lt; row</code>, вместо <code>col &lt; n</code>.
+			</p>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    int row, col;
+
+    row = 0;
+    while (row &lt; n) {
+        col = 0;
+        while (col &lt; row + 1) {
+            cout &lt;&lt; "*";
+            col = col + 1;
+        }
+        cout &lt;&lt; "\n";
+        row = row + 1;
+    }
+
+    return 0;
+}</code></pre>
+			<p>
+				В тази задача броят на изпълненията на вътрешния цикъл зависи от стойността на променливата на външния цикъл.
+			</p>
+			<p>
+				При <code>N</code> = 5 общият брой звездички е 1 + 2 + 3 + 4 + 5 = 15.
+			</p>
+		</details>
+	</article>
+
+	<div class="explain">
+		<p>
+			Досега използвахме вложени цикли, за да извеждаме символи. Сега ще използваме стойностите на променливите на двата цикъла, за да правим по-интересни неща.
+		</p>
+	</div>
+	
+	<article class="task">
+		<h3>Задача 1.3</h3>
+		
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Изведете таблицата за умножение на числата от 1 до <code>N</code>.
+			</p>
+			
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>1 2 3 4 5</div>
+						<div>2 4 6 8 10</div>
+						<div>3 6 9 12 15</div>
+						<div>4 8 12 16 20</div>
+						<div>5 10 15 20 25</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>1 2 3</div>
+						<div>2 4 6</div>
+						<div>3 6 9</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+		
+		<details class="solution">
+			<summary>Покажи решение</summary>
+			<p>
+				На всяка позиция трябва да изведем стойността на израза <code>(row + 1) * (col + 1)</code> понеже броим от 0.
+			</p>
+
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    int row, col;
+
+    row = 0;
+    while (row &lt; n) {
+        col = 0;
+        while (col &lt; n) {
+            cout &lt;&lt; (row + 1) * (col + 1) &lt;&lt; " ";
+            col = col + 1;
+        }
+        cout &lt;&lt; "\n";
+        row = row + 1;
+    }
+
+    return 0;
+}</code></pre>
+		</details>
+	</article>
+</section>
+
+<section id="problems-1">
+	<h2>2. Задачи I</h2>
+	
+	<div class="explain">
+		<p>Задачите от тази точка са качени в <a target="_blank" href="https://www.pesho.org">pesho.org</a> - задание "Седмица 11". <b>Каквото остане нерешено е за домашно :)</b>
+		</p>
+	</div>
+
+	<article class="task">
+		<h3>Задача 2.1</h3>
+		<div>
+			<p>
+				Въвеждат се <code>N</code> и <code>M</code> (1 &le; <code>N</code>, <code>M</code> &le; 100). Нарисувайте правоъгълник от звездички с височина <code>N</code> и ширина <code>M</code>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4 7</div>
+					</td>
+					<td>
+						<div>*******</div>
+						<div>*******</div>
+						<div>*******</div>
+						<div>*******</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5 2</div>
+					</td>
+					<td>
+						<div>**</div>
+						<div>**</div>
+						<div>**</div>
+						<div>**</div>
+						<div>**</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 6</div>
+					</td>
+					<td>
+						<div>******</div>
+					</td>
+				</tr>
+			</table>
+		
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.2</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте обърнат триъгълник от звездички с височина <code>N</code>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>*****</div>
+						<div>****</div>
+						<div>***</div>
+						<div>**</div>
+						<div>*</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>***</div>
+						<div>**</div>
+						<div>*</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>*</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.3</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте квадрат със страна <code>N</code>, на който само външните очертания са съставени от звездички. Вътрешността на квадрата е запълнена с точки.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>6</div>
+					</td>
+					<td>
+						<div>******</div>
+						<div>*....*</div>
+						<div>*....*</div>
+						<div>*....*</div>
+						<div>*....*</div>
+						<div>******</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>***</div>
+						<div>*.*</div>
+						<div>***</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>2</div>
+					</td>
+					<td>
+						<div>**</div>
+						<div>**</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>*</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.4</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте шахматна дъска с <code>N</code> реда и <code>N</code> колони.
+			</p>
+			<p>
+				За белите полета използвайте символа <code>.</code> (точка), а за черните - символа <code>#</code>.
+			</p>
+			<p>
+				Горното ляво поле трябва да бъде бяло.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>.#.#.</div>
+						<div>#.#.#</div>
+						<div>.#.#.</div>
+						<div>#.#.#</div>
+						<div>.#.#.</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+					</td>
+					<td>
+						<div>.#.#</div>
+						<div>#.#.</div>
+						<div>.#.#</div>
+						<div>#.#.</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>.</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.5</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Нарисувайте пирамида от звездички с височина <code>N</code>.
+			</p>
+			<p>
+				На първия ред има една звездичка, на втория -
+				три, на третия - пет и така нататък.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>    *</div>
+						<div>   ***</div>
+						<div>  *****</div>
+						<div> *******</div>
+						<div>*********</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>  *</div>
+						<div> ***</div>
+						<div>*****</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>*</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.6</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Изведете таблица за събиране на числата от 1 до <code>N</code>.
+			</p>
+			<p>
+				На ред <code>row</code> и колона <code>col</code> трябва да бъде записана сумата на числата <code>row</code> и <code>col</code>.
+			</p>
+			<p>
+				<i>Не се притеснявайте, че таблицата става "крива" заради многоцифрени числа.</i>
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+					</td>
+					<td>
+						<div>2 3 4 5</div>
+						<div>3 4 5 6</div>
+						<div>4 5 6 7</div>
+						<div>5 6 7 8</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>2 3 4</div>
+						<div>3 4 5</div>
+						<div>4 5 6</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>2</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.7</h3>
+		<div>
+			<p>
+				Въвежда се <code>N</code> (1 &le; <code>N</code> &le; 100). Изведете числов триъгълник с <code>N</code> реда.
+			</p>
+			<p>
+				Числата започват от 1 и всяко следващо е с 1 по-голямо от предишното.
+			</p>
+			<p>
+				<i>Не се притеснявайте, че триъгълникът става "крив" заради многоцифрени числа.</i>
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>1</div>
+						<div>2 3</div>
+						<div>4 5 6</div>
+						<div>7 8 9 10</div>
+						<div>11 12 13 14 15</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>1</div>
+						<div>2 3</div>
+						<div>4 5 6</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+					<td>
+						<div>1</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 2.8</h3>
+		<div>
+			<p>
+				Въвеждат се <code>N</code> и <code>M</code> (1 &le; <code>N</code>, <code>M</code>  &le; 100). Изведете таблица с <code>N</code> реда и <code>M</code> колони състаена от естествените числа от 1 до <code>M*N</code>.
+			</p>
+			<p>
+				На първия ред са първите <code>M</code> числа, на втория - следващите <code>M</code> и т.н. На нечетните редове (първи, трети и т.н.) числата са подредени по геолемина отляво надясно, а на четните (втори, четвърти и т.н.) - отдясно наляво.
+			</p>
+			<p>
+				<i>Не се притеснявайте, че таблицата става "крива" заради многоцифрени числа.</i>
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4 5</div>
+					</td>
+					<td>
+						<div>1 2 3 4 5</div>
+						<div>10 9 8 7 6</div>
+						<div>11 12 13 14 15</div>
+						<div>20 19 18 17 16</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3 2</div>
+					</td>
+					<td>
+						<div>1 2</div>
+						<div>4 3</div>
+						<div>5 6</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4 1</div>
+					</td>
+					<td>
+						<div>1</div>
+						<div>2</div>
+						<div>3</div>
+						<div>4</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 5</div>
+					</td>
+					<td>
+						<div>1 2 3 4 5</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+	
+</section>
+
+<section id="sequences-nested-loops">
+	<h2>3. Редици от числа и вложени цикли</h2>
+
+	<div class="explain">
+		<p>
+			Досега използвахме вложени цикли за рисуване на фигури и извеждане на таблици. Външният цикъл отговаряше за редовете, а вътрешният - за елементите във всеки ред.
+		</p>
+		<p>
+			Вложените цикли обаче имат и много други приложения.
+		</p>
+		<p>
+			Вече знаем как с помощта на цикъл да намерим броя на цифрите на едно число, сумата на цифрите му или да проверим дали то е просто.
+		</p>
+		<p>
+			Ами ако вместо едно число ни бъдат дадени 100 числа и трябва да направим същото за всяко от тях?
+		</p>
+		<p>
+			Отново можем да използваме вложени цикли! Външният цикъл ще отговаря за това кое число разглеждаме в момента, а вътрешният - за обработката на самото число.
+		</p>
+	</div>
+	
+	<article class="task">
+		<h3>Задача 3.1</h3>
+		<div>
+			<p>
+				Дадени са <code>N</code> числа. Напишете програма, която за всяко от тях извежда броя на цифрите му.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвежда числото <code>N</code>. На втория ред се въвеждат <code>N</code> естествени числа, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете <code>N</code> числа, разделени с интервал - броя на цифрите на всяко от въведените числа, в реда на въвеждането им.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; <code>N</code> &le; 10<sup>5</sup>.<br>Всяко от дадените числа е между 1 и 10<sup>9</sup>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+						<div>12 7 100 2026 12345</div>
+					</td>
+					<td>
+						<div>2 1 3 4 5</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+						<div>9 99 999 9999</div>
+					</td>
+					<td>
+						<div>1 2 3 4</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+						<div>1 1000000000 1000</div>
+					</td>
+					<td>
+						<div>1 10 4</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+						<div>123</div>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+				</tr>
+			</table>
+		
+		</div>
+		
+		<details class="solution">
+			<summary>Покажи решение</summary>
+			
+			<p>
+				Преди няколко теми се научихме как да намерим броя цифри на едно число - броим колко пъти трябва да го разедлим на 10 докато не стане 0. Тук ще направим същото, но за всяко от въведените числа чрез вложен цикъл.
+			</p>
+			<p>
+				Ще използваме външен цикъл, който прочита числата едно по едно, и вътрешен цикъл, който намира броя на цифрите на текущото число.
+			</p>
+			<p>
+				Важно е преди всяко започване на вътрешния цикъл да нулираме <code>digitCount</code>, така че да пресметне правилно броя цифри на текущото число!
+			</p>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+
+    int step = 0;
+    int digitCount;
+    while (step &lt; n) {
+        int x;
+        cin &gt;&gt; x;
+
+        digitCount = 0;
+        while (x &gt; 0) {
+            x = x / 10;
+            digitCount = digitCount + 1;
+        }
+
+        cout &lt;&lt; digitCount &lt;&lt; &quot; &quot;;
+        step = step + 1;
+    }
+
+    cout &lt;&lt; &quot;\n&quot;;
+    return 0;
+}</code></pre>
+		</details>
+	</article>
+	
+	<article class="task">
+		<h3>Задача 3.2</h3>
+		<div>
+			<p>
+				Дадени са две числа <code>A</code> и <code>B</code>. Напишете програма, която извежда всички прости числа в интервала от <code>A</code> до <code>B</code> включително, както и техния брой.
+			</p>
+			<p>
+				<i>Припомняме, че едно естествено число е просто, ако е по-голямо от 1 и има точно два естествени делителя - 1 и самото себе си.</i>
+			</p>
+			<p>
+				<b>Вход:</b> На един ред се въвеждат числата <code>A</code> и <code>B</code>, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> На първия ред изведете всички прости числа в дадения интервал в нарастващ ред, разделени с интервал.
+				<br>
+				На втория ред изведете техния брой.
+				<br>
+				<i>Ако в интервала няма прости числа, оставете първия ред празен и изведете 0 на втория ред.</i>
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; A &le; B &le; 10<sup>5</sup>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 20</div>
+					</td>
+					<td>
+						<div>2 3 5 7 11 13 17 19</div>
+						<div>8</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>20 40</div>
+					</td>
+					<td>
+						<div>23 29 31 37</div>
+						<div>4</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>14 16</div>
+					</td>
+					<td>
+						<div><br></div>
+						<div>0</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>7 7</div>
+					</td>
+					<td>
+						<div>7</div>
+						<div>1</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 2</div>
+					</td>
+					<td>
+						<div>2</div>
+						<div>1</div>
+					</td>
+				</tr>
+			</table>
+		
+		</div>
+		
+		<details class="solution">
+			<summary>Покажи решение</summary>
+			
+			<p>
+				Припомняме си как проверяваме дали число е просто (от тема 8) и го правим във (външен) цикъл за всяко от числата от <code>A</code> до <code>B</code>.
+			</p>
+			<p>
+				Преди всяко започване на вътрешния цикъл не забравяме да дадем "начални" стойности на променливите, които ползва - <code>countDiv</code> и <code>div</code>.
+			</p>
+			
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a, b;
+    cin &gt;&gt; a &gt;&gt; b;
+
+    int primeCount = 0;
+    int x = a;
+    int countDiv;
+    long long div;
+    while (x &lt;= b) {
+        countDiv = 0;
+        div = 2;
+        while (div * div &lt;= x) {
+            if (x % div == 0) {
+                countDiv = countDiv + 1;
+            }
+            div = div + 1;
+        }
+
+        if (countDiv == 0 &amp;&amp; x &gt; 1) {
+            cout &lt;&lt; x &lt;&lt; &quot; &quot;;
+            primeCount = primeCount + 1;
+        }
+
+        x = x + 1;
+    }
+
+    cout &lt;&lt; &quot;\n&quot;;
+    cout &lt;&lt; primeCount &lt;&lt; &quot;\n&quot;;
+    return 0;
+}</code></pre>
+		</details>
+	</article>
+
+</section>
+
+<section id="problems-2">
+	<h2>4. Задачи II</h2>
+	
+	<div class="explain">
+		<p>Задачите от тази точка са качени в <a target="_blank" href="https://www.pesho.org">pesho.org</a> - задание "Седмица 11". <b>Каквото остане нерешено е за домашно :)</b>
+		</p>
+	</div>
+	
+	<article class="task">
+		<h3>Задача 4.1</h3>
+		<div>
+			<p>
+				Дадени са <code>N</code> естествени числа. Намерете сумата на цифрите на всяко от тях.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвежда числото <code>N</code>. На втория ред се въвеждат <code>N</code> естествени числа, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете <code>N</code> числа, разделени с интервал - сумите на цифрите на дадените числа в реда на въвеждането им.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; <code>N</code> &le; 10<sup>5</sup>.<br>Всяко от дадените числа е между 1 и 10<sup>9</sup>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+						<div>123 7 100 555 2026</div>
+					</td>
+					<td>
+						<div>6 7 1 15 10</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+						<div>9 99 999 9999</div>
+					</td>
+					<td>
+						<div>9 18 27 36</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+						<div>1000 1001 1010</div>
+					</td>
+					<td>
+						<div>1 2 2</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+						<div>999999999</div>
+					</td>
+					<td>
+						<div>81</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+	
+	<article class="task">
+		<h3>Задача 4.2</h3>
+		<div>
+			<p>
+				Дадени са <code>N</code> числа. Намирете това от тях с най-голяма сума на цифрите.
+			</p>
+			<p>
+				Ако има няколко числа с една и съща най-голяма сума на цифрите, изведете първото от тях в реда на въвеждането.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвежда числото <code>N</code>. На втория ред се въвеждат <code>N</code> естествени числа, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете на един ред намереното число и сумата на цифрите му раделени с интервал.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; <code>N</code> &le; 10<sup>5</sup>.<br>Всяко от дадените числа е между 1 и 10<sup>9</sup>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+						<div>123 99 5000 321 88</div>
+					</td>
+					<td>
+						<div>99 18</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+						<div>123 222 321 100</div>
+					</td>
+					<td>
+						<div>123 6</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+						<div>1000000000 999 100</div>
+					</td>
+					<td>
+						<div>999 27</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1</div>
+						<div>2026</div>
+					</td>
+					<td>
+						<div>2026 10</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+	
+	<article class="task">
+		<h3>Задача 4.3</h3>
+		<div>
+			<p>
+				Дадени са две числа <code>A</code> и <code>B</code>. Намирете числото в интервала от <code>A</code> до <code>B</code> включително, което има най-много делители.
+			</p>
+			<p>
+				Ако няколко числа имат еднакъв максимален брой делители, изведете най-малкото от тях.
+			</p>
+			<p>
+				Например числото 12 има шест делителя: 1, 2, 3, 4, 6 и 12.
+			</p>
+			<p>
+				<b>Вход:</b> На един ред се въвеждат числата <code>A</code> и <code>B</code>, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете на един ред намереното число и броя на делителите му раделени с интервал.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; <code>A</code> &le; <code>B</code> &le; 10<sup>5</sup>.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 10</div>
+					</td>
+					<td>
+						<div>6 4</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>10 20</div>
+					</td>
+					<td>
+						<div>12 6</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>20 30</div>
+					</td>
+					<td>
+						<div>24 8</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>7 7</div>
+					</td>
+					<td>
+						<div>7 2</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 1</div>
+					</td>
+					<td>
+						<div>1 1</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>1 10000</div>
+					</td>
+					<td>
+						<div>7560 64</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+
+	<article class="task">
+		<h3>Задача 4.4</h3>
+		<div>
+			<p>
+				Три естествени числа A, B и C наричаме Питагорова тройка, ако за тях е изпълнено равенството:
+			</p>
+			<p>
+				<code>A<sup>2</sup> + B<sup>2</sup> = C<sup>2</sup></code>
+			</p>
+			<p>
+				Например числата 3, 4 и 5 образуват Питагорова тройка, защото 9 + 16 = 25.
+			</p>
+			<p>
+				Дадено е естествено число <code>N</code>. Намерете всички Питагорови тройки, за които 1 &le; <code>A</code> &lt; <code>B</code> &lt; <code>C</code> &le; <code>N</code>.
+			</p>
+			<p>
+				<b>Вход:</b> На един ред е дадено числото <code>N</code>.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете всяка намерена тройка на отделен ред. Тройките трябва да бъдат подредени по нарастваща стойност на <code>A</code>, а при равни стойности на <code>A</code> - по нарастваща стойност на <code>B</code>. Ако няма такива тройки, изведете 0.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 &le; <code>N</code> &le; 100.
+			</p>
+						
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>10</div>
+					</td>
+					<td>
+						<div>3 4 5</div>
+						<div>6 8 10</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>15</div>
+					</td>
+					<td>
+						<div>3 4 5</div>
+						<div>5 12 13</div>
+						<div>6 8 10</div>
+						<div>9 12 15</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>3 4 5</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>4</div>
+					</td>
+					<td>
+						<div>0</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+</section>
+
+</div>
+</body>
+</html>

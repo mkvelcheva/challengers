@@ -75,3 +75,10 @@ lessons:
     resources:
       - theory
       - homework
+
+  - number: "11"
+    date: "30 ноември"
+    title: "Вложени цикли"
+    resources:
+      - theory
+      - homework
