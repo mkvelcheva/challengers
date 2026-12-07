@@ -279,6 +279,10 @@ img.capped-img {
 	background-color: #dddddd;
 }
 
+.sample-cases td:not(:first-child) {
+	vertical-align: top;
+}
+
 .sample-header-row th{
 	background-color: lightblue;
 	min-width: 100px;
