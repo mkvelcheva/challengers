@@ -17,6 +17,7 @@
 	<h1>Цикъл for</h1>
 	<p>C++ · Школа по информатика · 5. клас · Седмица 12</p>
 	<nav>
+		<a href="#shortcuts">Благинки</a>
 		<a href="#for">for</a>
 		<a href="#problems-1">Задачи I</a>
 		<a href="#comments">Коментари</a>
@@ -24,6 +25,10 @@
 		<a href="#problems-2">Задачи II</a>
 	</nav>
 </header>
+
+<p>
+	TODO: Да се качат тия задачи в <a target="_blank" href="https://pesho.org">pesho.org</a>.
+</p>
 
 <section id="TODO" hidden>
 	<h2>0. TEMPLATE - изтрий преди качване</h2>
@@ -118,124 +123,420 @@
 	
 </section>
 
-<h2>0. C++</h2>
-<div class="explain">
-	<p>
-	Какво ще изведе този код?
-	</p>
-	
-<pre><code>int i = 0;
-i = i + 1;
-cout &lt;&lt; i &lt;&lt; '\n';
-</code></pre>
-
-	<p>
-	Получаваме 1. Увеличаването с 1 се среща толкова често, че в C++ има кратък запис за него. Когато го използваме като самостоятелна команда, <code>i++</code> прави същото като <code>i = i + 1;</code>.
-	</p>
-	
-	<pre><code>int i = 0;
-i++;
-cout &lt;&lt; i &lt;&lt; '\n';
-</code></pre>
-
-	<p>
-	Естествено това важи и за останалите операции:<br>
-	<b>TODO: да се вкара в табличка?</b> <br>
-	Вместо:			----------->Ще пишем:<br>
-	<code>i = i + 1</code>------><code>i++</code><br>
-	<code>i = i - 1</code>------><code>i--</code><br>
-	<code>i = i + 5</code>------><code>i += 5</code><br>
-	<code>i = i - 5</code>------><code>i -= 5</code><br>
-	<code>i = i * 5</code>------><code>i *= 5</code><br>
-	<code>i = i / 5</code>------><code>i /= 5</code><br>
-	<code>i = i % 5</code>------><code>i %= 5</code><br>
-	</p>
-	</div>
-	
-	
-	<div class="explain">	
-	<p>
-		Какво ще изведе този цикъл? Откъде започваме, докога продължаваме, какво се променя след всяко повторение?
-	</p>
-	<pre>
-<code>int i = 0;
-while (i &lt; 5)
-{
-    cout &lt;&lt; i &lt;&lt; '\n';
-    i++;
-}</code>
-</pre>
-<p>
-			Съществената част от тази задача е какво ще изведе цикълът. 
-			А нямаше ли да е по-лесно, ако можеше да съберем останалите три действия на един ред?
-		</p>
-	<p>
-		TODO: Да се качат тия задачи в <a target="_blank" href="https://pesho.org">pesho.org</a>.
-	</p>
-</div>
-
-<section id="for">
-	<h2>1. Цикъл for</h2>
+<section id="shortcuts">
+	<h2>1. Благинки</h2>
 	<div class="explain">
 		<p>
-			Цикълът <code>for</code> ни позволява да правим точно това!
+			Как изглеждат най-често стъпките на нашите цикли? Почти винаги са <code>row = row + 1</code>, <code>x = x * 2</code> или <code>a = a / 10</code>. 
 		</p>
-		
 		<p>
-<pre><code>for (&ltначална стойност>; &ltусловие>; &ltстъпка>)
-{
-    &ltкод за изпълнение, ако условието е вярно> 
-}</code></pre>
+			Какво става като променливата не се казва <code>x</code>, ами <code>promenlivaSMnogoMnogoDulgoIme</code>? Трябва да пишем например <code>promenlivaSMnogoMnogoDulgoIme = promenlivaSMnogoMnogoDulgoIme + 1</code>, което е страшно досадно.
 		</p>
-		
 		<p>
-		Началната стойност се задава веднъж. Преди всяко повторение проверяваме дали условието е все още вярно. Ако условието е вярно, изпълняваме тялото в скобите. След това изпълняваме стъпката и проверяваме отново.
+			В C++ има няколко "съкратени" записа, които ще използваме от тук нататък. Например вместо <code>x = x + 1</code> ще пишем <code>x++</code>, вместо <code>x = x * 5</code> ще пишем <code>x *= 5</code>. Всичките са показани в следната таблица:
 		</p>
 		
-		<p>Следващият цикъл извежда числата от 0 до 4, всяко на отделен ред.</p>
+		<table class="sample-cases">
+			<tr class="sample-header-row">
+				<th>Действие</th>
+				<th>Код до сега</th>
+				<th>"Съкратен" код</th>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Увеличаване с 1</div></td>
+				<td><div>i = i + 1</div></td>
+				<td><div>i++ (или ++i)</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Намаляване с 1</div></td>
+				<td><div>i = i - 1</div></td>
+				<td><div>i-- (или --i)</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Увеличаване с A</div></td>
+				<td><div>i = i + A</div></td>
+				<td><div>i += A</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Намаляване с A</div></td>
+				<td><div>i = i - A</div></td>
+				<td><div>i -= A</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Умножаване с A</div></td>
+				<td><div>i = i * A</div></td>
+				<td><div>i *= A</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>Разделяне на A</div></td>
+				<td><div>i = i / A</div></td>
+				<td><div>i /= A</div></td>
+			</tr>
+			<tr class="sample-row">
+				<td><div>"Процентване" на A</div></td>
+				<td><div>i = i % A</div></td>
+				<td><div>i %= A</div></td>
+			</tr>
+		</table>
+		<p>
+			В горната таблица <code>A</code> може да бъде всякакъв израз - от проста стойност, например 
+			<br>
+			<code>i += 5</code>
+			<br>
+			до нещо по-сложно например
+			<br>
+			<code>i *= (row + 13) % 4 + col</code>
+		</p>
+		<p>
+			<i>От тук идва и името на езика C++. Той възниква от по-стария език C и добавя нови функционалности.</i>
+		</p>
+	</div>
+</section>
+
+<section id="for">
+	<h2>2. Цикъл for</h2>
 	
-<pre><code>for (int i = 0; i &lt; 5; i++)
-{
-    cout &lt;&lt; i &lt;&lt; '\n';
-}</code></pre>
-			
+	<div class="explain">
 		<p>
-		TODO: линкче към задачата<br>
-		Да решим Задача 1.2 от Школа11
+			<code>while</code> циклите ни досега винаги имаха няколко основни елемента - <b>"инициализация"</b> преди цикъла (началната стойност на брояча например), <b>условие</b>, <b>тяло</b> (същинската работа на цикъла) и <b>"стъпка"</b> (увеличаване на брояча на цикъла). 
+			<br>
+			<i>Стъпката на практика е част от тялото, но е удобно да си мислим за нея отделно.</i>
 		</p>
-<details class="solution">
-    <summary>Покажи решение</summary>
-    <p>Номерираме редовете от 0. На ред с индекс <code>row</code>
-        извеждаме <code>row + 1</code> звездички, след което преминаваме на нов ред.</p>
+		
+<pre><code>&lt;инициализация&gt;
+while(&lt;условие&gt;)
+{
+    &lt;тяло&gt;
+    &lt;стъпка&gt;
+}</code>
+</pre>
+		<br>
+		<p>
+			Това обаче е доста разхвърляно - например често забравяме стъпката на цикъла, понеже дълго време пишем тялото на цикъла, понякога забравяме да инициализираме променливите и т.н. В C++ има друг цикъл, който доста често ще е по-удобен за ползване - цикълът <code>for</code>. Той излгежда така:
+		</p>
+
+<pre><code>for(&ltинициализация&gt;; &ltусловие&gt;; &ltстъпка&gt;)
+{
+    &ltтяло&gt;
+}</code></pre>
+		<br>
+		
+		<p>
+			Фунционално работи точно като <code>while</code>-ът от горе - в началото веднъж се изпълнява инициализацията, проверява се условието - ако е вярно се изпълнява тялото, след което се ипзълнява стъпката, проверява се пак условието и т.н. докато условието не бъде нарушено.
+		</p>
+	</div>
+	
+	<div class="explain">
+		<p>
+			Например следният познат код:
+		</p>
+
+<pre><code>int i = 0;
+while(i &lt; n)
+{
+    cout &lt;&lt; i &lt;&lt; "\n";
+    i++;
+}</code></pre>
+		<br>
+		
+		<p>
+			Може да бъде написан с <code>for</code> така:
+		</p>
+		
+<pre><code>for(int i = 0; i &lt; n; i++)
+{
+    cout &lt;&lt; i &lt;&lt; "\n";
+}</code></pre>
+		<br>
+		
+		<p>
+			От тук нататък, когато трябва направим нещо точно <code>n</code> пъти, ще ползваме <code>for</code> точно както е написан горе.
+		</p>
+		
+		<p>
+			Имена на променливите, които ще ползваме за броячи/стъпки на <code>for</code>-овете ще са <code>i</code>, <code>j</code>, <code>k</code>  (по конвенция), <code>row</code>, <code>col</code> (когато рисуваме картинки например) и т.н.
+		</p>
+	</div>
+		
+	<div class="explain">
+		<p>
+			Ето как можем да решим <a target="_blank" href="./11_theory.html#task-1-1">Задача 1.1</a> и <a target="_blank" href="./11_theory.html#task-1-2">Задача 1.2</a> и от миналата тема с <code>for</code>:
+		</p>
+		
+		<details class="solution">
+			<summary>Покажи решение Задача на 1.1</summary>
+			<p>
+				<code>5</code> пъти извеждаме <code>n</code> звездички и нов ред.
+			</p>
+
 <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
 int main()
 {
-    int N;
-    cin &gt;&gt; N;
+    int n;
+    cin &gt;&gt; n;
 
-    for (int row = 0; row &lt; N; row++)
+    for (int row = 0; row &lt; 5; row++)
     {
-        for (int col = 0; col &lt; row + 1; col++)
+        for (int col = 0; col &lt; n; col++)
         {
-            cout &lt;&lt; '*';
+            cout &lt;&lt; "*";
         }
 
-        cout &lt;&lt; '\n';
+        cout &lt;&lt; "\n";
     }
 
     return 0;
 }</code></pre>
-</details>
-		<p>
-			TODO: конвенционалните имена (i/j/k/row/col)
-		</p>
+
+		</details>
+		
+		<details class="solution">
+			<summary>Покажи решение Задача на 1.2</summary>
+			<p>
+				Номерираме редовете от <code>0</code> до <code>n - 1</code>. На ред <code>row</code> извеждаме <code>row + 1</code> звездички, след което преминаваме на нов ред.
+			</p>
+			
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+    int n;
+    cin &gt;&gt; n;
+
+    for (int row = 0; row &lt; n; row++)
+    {
+        for (int col = 0; col &lt; row + 1; col++)
+        {
+            cout &lt;&lt; "*";
+        }
+
+        cout &lt;&lt; "\n";
+    }
+
+    return 0;
+}</code></pre>
+		</details>
 	</div>	
 </section>
 
 <section id="problems-1">
-	<h2>2. Задачи I</h2>
+	<h2>3. Задачи I</h2>
+	
+	<article class="task" id="task-3-1">
+		<h3>Задача 3.1</h3>
+		<div>
+			<p>
+				Дадено е нечетно число <code>N</code>. Нарисувайте снежинка с размер <code>N</code> реда и <code>N</code>  колони. Снежинката е квадрат, в който средният ред и колона и двата диагонала са <code>*</code>, а всички останали клетки са <code>.</code>.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвежда числото <code>N</code>.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете снежинка с размер <code>N</code> реда и <code>N</code> колони.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 ≤ <code>N</code> ≤ 101. <code>N</code> е нечетно.
+			</p>
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>7</div>
+					</td>
+					<td>
+						<div>*..*..*</div>
+						<div>.*.*.*.</div>
+						<div>..***..</div>
+						<div>*******</div>
+						<div>..***..</div>
+						<div>.*.*.*.</div>
+						<div>*..*..*</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5</div>
+					</td>
+					<td>
+						<div>*.*.*</div>
+						<div>.***.</div>
+						<div>*****</div>
+						<div>.***.</div>
+						<div>*.*.*</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>3</div>
+					</td>
+					<td>
+						<div>***</div>
+						<div>***</div>
+						<div>***</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+	
+	<article class="task" id="task-3-2">
+		<h3>Задача 3.2</h3>
+		<div>
+			<p>
+				Дадени са две числа <code>A</code> и <code>B</code>. За всяко от числата от <code>A</code> до <code>B</code> (включително) намерете най-голямата степен на 3, която го дели.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвеждат числота <code>A</code> и <code>B</code>, разделени с интервал.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете на един ред разделени с интервал <code>B - A + 1</code> стойности разделени с интервал - най-голямата степен на 3, която дели <code>A</code>, след нея тази за <code>A + 1</code>, <code>A + 2</code> и т.н. до <code>B</code>.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 ≤ <code>A</code> ≤ <code>B</code> ≤ 10<sup>6</sup>
+			</p>
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>5 10</div>
+					</td>
+					<td>
+						<div>1 3 1 1 9 1</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>15 30</div>
+					</td>
+					<td>
+						<div>3 1 1 9 1 1 3 1 1 3 1 1 9 1 1 3</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>160 163</div>
+					</td>
+					<td>
+						<div>1 1 81 1</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>39365 39367</div>
+					</td>
+					<td>
+						<div>1 19683 1</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</article>
+	
+	<article class="task" id="task-3-3">
+		<h3>Задача 3.3</h3>
+		<div>
+			<p>
+				Дадени са числата <code>N</code> и <code>N</code>. Нарисувайте елха с размер <code>N</code> реда и <code>N</code>  колони. Снежинката е квадрат, в който средният ред и колона и двата диагонала са <code>*</code>, а всички останали клетки са <code>.</code>.
+			</p>
+			<p>
+				<b>Вход:</b> На първия ред се въвежда числото <code>N</code>. На втория ред <i><b>блабла</b></i>.
+			</p>
+			<p>
+				<b>Изход:</b> Изведете на един ред намереното число и <i><b>блабла</b></i>.
+			</p>
+			<p>
+				<b>Ограничения:</b> 1 ≤ <code>N</code> ≤ 10<sup>5</sup>. <i><b>блабла</b></i>.
+			</p>
+			<p><b>TODO тестове</b></p>
+			<table class="sample-cases">
+				<tr class="sample-header-row">
+					<th class="sample-header-hide-tests-cell">
+						<button class="hide-tests-button">Скрий тестовете</button>
+					</th>
+					<th>Вход</th>
+					<th>Изход</th>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>TODO</div>
+						<div>TODO TODO TODO TODO</div>
+						<div>TODO TODO TODO TODO</div>
+					</td>
+					<td>
+						<div>TODO</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>TODO</div>
+					</td>
+					<td>
+						<div>TODO</div>
+						<div>TODO</div>
+					</td>
+				</tr>
+				<tr class="sample-row">
+					<td>
+						<button class="copy-input-button">копирай</button>
+					</td>
+					<td>
+						<div>TODO TODO TODO</div>
+					</td>
+					<td>
+						<div>TODO TODO TODO</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+		
+		<details class="solution">
+			<summary>Покажи решение</summary>
+<pre><code>TODO код (<a target="_blank" style="color: gray;" href="https://emn178.github.io/online-tools/html_encode.html">escape-нат</a>)</code></pre>
+		</details>
+	</article>
+	
 	<div class="explain">
 		<p>
 			TODO: микс от рисуване на картинки и обработване на редици 
@@ -248,11 +549,11 @@ int main()
 			<br>
 			TODO: Може би тук общо 6 по-леснички
 		</p>
-	</div>	
+	</div>
 </section>
 
 <section id="comments">
-	<h2>3. Коментари в кода</h2>
+	<h2>4. Коментари в кода</h2>
 	<div class="explain">
 		<p>
 			TODO: някво (кратко) обяснение на коментари (само едноредови?)
@@ -264,7 +565,7 @@ int main()
 </section>
 
 <section id="scope">
-	<h2>4. Scope на променливи</h2>
+	<h2>5. Scope на променливи</h2>
 	<div class="explain">
 		<p>
 			TODO: пример (код) за дефиниране на променлива в if/while/for и тва че не се вижда (не се компилира) извън if-a/while-a/for-a
@@ -284,7 +585,7 @@ int main()
 </section>
 
 <section id="problems-2">
-	<h2>5. Задачи II</h2>
+	<h2>6. Задачи II</h2>
 	<div class="explain">
 		<p>
 			TODO: микс от рисуване на картинки и обработване на редици 
