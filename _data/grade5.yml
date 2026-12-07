@@ -82,3 +82,10 @@ lessons:
     resources:
       - theory
       - homework
+
+  - number: "12"
+    date: "07 декември"
+    title: "Цикъл for"
+    resources:
+      - theory
+      - homework
