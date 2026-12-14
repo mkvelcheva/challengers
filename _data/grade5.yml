@@ -89,3 +89,10 @@ lessons:
     resources:
       - theory
       - homework
+
+  - number: "13"
+    date: "14 декември"
+    title: "Тренировъчно 5"
+    resources:
+      - theory
+      - homework
